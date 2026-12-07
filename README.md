@@ -18,6 +18,22 @@
 
 </div>
 
+## 🎬 Demo Video (2-Minute Walkthrough)
+
+Watch VibeCI catch Windows-to-Linux casing traps, block lazy AI `@ts-ignore` & deleted-assertion cheats, flag missing local toolchains, and validate PR templates in real time:
+
+<div align="center">
+
+<video src="https://github.com/Darshan3690/The-Dev-Pocket/raw/main/assets/vibeci-demo.mp4" controls poster="assets/vibeci-demo.jpg" width="100%"></video>
+
+[![Watch VibeCI Demo Video](assets/vibeci-demo.jpg)](assets/vibeci-demo.mp4)
+
+[▶ Watch / Download `vibeci-demo.mp4` (2m 04s, 1080p)](https://github.com/Darshan3690/The-Dev-Pocket/raw/main/assets/vibeci-demo.mp4)
+
+</div>
+
+---
+
 ## 🚀 Published on npm Registry
 
 `vibeci` is officially published on npm!
